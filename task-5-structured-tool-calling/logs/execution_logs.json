@@ -1,0 +1,103 @@
+[
+  {
+    "timestamp": "2026-12-27T07:54:39.460053+00:00",
+    "user_query": "Calculate 5 hours of downtime at ₹2,000 per hour",
+    "selected_tool": "calculate_downtime",
+    "status": "success",
+    "tool_calls": [
+      {
+        "arguments": {
+          "cost_per_hour": 2000,
+          "hours": 5
+        },
+        "tool_name": "calculate_downtime",
+        "status": "success",
+        "result": {
+          "total_cost": 10000.0
+        }
+      }
+    ],
+    "final_response": "The total cost for 5 hours of downtime at ₹2,000 per hour is **₹10,000**."
+  },
+  {
+    "timestamp": "2026-12-27T07:54:40.382424+00:00",
+    "user_query": "Estimate repair cost with ₹5,000 parts and ₹3,000 labour",
+    "selected_tool": "estimate_repair_cost",
+    "status": "success",
+    "tool_calls": [
+      {
+        "arguments": {
+          "labor_cost": 3000,
+          "parts_cost": 5000
+        },
+        "tool_name": "estimate_repair_cost",
+        "status": "success",
+        "result": {
+          "repair_cost": 8000.0
+        }
+      }
+    ],
+    "final_response": "The estimated total repair expense is **₹8,000** (₹5,000 for parts + ₹3,000 for labour)."
+  },
+  {
+    "timestamp": "2026-12-27T07:54:41.448519+00:00",
+    "user_query": "Summarize this maintenance report: Pump P-101 showed high vibration during the morning shift. The technician found a damaged bearing. The bearing was replaced and the pump was restarted. The canteen was closed that day. Recommend a vibration check next week.",
+    "selected_tool": "generate_summary",
+    "status": "success",
+    "tool_calls": [
+      {
+        "arguments": {
+          "report_text": "Pump P-101 showed high vibration during the morning shift. The technician found a damaged bearing. The bearing was replaced and the pump was restarted. The canteen was closed that day. Recommend a vibration check next week."
+        },
+        "tool_name": "generate_summary",
+        "status": "success",
+        "result": {
+          "summary": "The bearing was replaced and the pump was restarted. Recommend a vibration check next week."
+        }
+      }
+    ],
+    "final_response": "The bearing was replaced and the pump was restarted. Recommend a vibration check next week."
+  },
+  {
+    "timestamp": "2026-12-27T07:54:42.473419+00:00",
+    "user_query": "What is preventive maintenance?",
+    "selected_tool": null,
+    "status": "no_tool_needed",
+    "tool_calls": [],
+    "final_response": "Preventive maintenance (PM) is a proactive approach to keeping equipment, machinery, or systems running smoothly by performing regular, scheduled inspections, servicing, and minor repairs before a failure occurs. The goal is to:\n\n1. **Identify and address wear‑and‑tear early** – By checking components on a set timetable (daily, weekly, monthly, etc.), you can spot signs of deterioration or impending problems before they cause a breakdown.\n2. **Extend asset life** – Routine lubrication, cleaning, calibration, and part replacements help equipment operate within its design specifications for a longer period.\n3. **Reduce unplanned downtime** – Fixing small issues in advance minimizes the chance of sudden, costly failures that halt production or service.\n4. **Improve safety and compliance** – Well‑maintained equipment is less likely to create hazardous conditions, and many industries have regulatory requirements that are met through documented preventive‑maintenance programs.\n5. **Control costs** – While there is an upfront expense for scheduled work, it’s usually far lower than the emergency repair, overtime labor, and lost revenue associated with unexpected breakdowns.\n\nTypical preventive‑maintenance activities include:\n\n- **Inspections** (visual checks, vibration analysis, thermography)\n- **Lubrication** of moving parts\n- **Cleaning** to remove debris or contaminants\n- **Calibration** of sensors and control devices\n- **Replacement** of consumables (filters, belts, seals) on a set interval\n- **Software updates** and firmware patches for digital systems\n- **Testing** of safety interlocks and alarms\n\nA well‑structured preventive‑maintenance program is usually documented in a maintenance plan or schedule, often managed with a Computerized Maintenance Management System (CMMS) that tracks tasks, intervals, labor, and parts usage. By staying ahead of problems, organizations can keep operations running efficiently, safely, and cost‑effectively."
+  },
+  {
+    "timestamp": "2026-12-27T07:54:42.940395+00:00",
+    "user_query": "Calculate downtime for -4 hours at ₹2,000 per hour",
+    "selected_tool": null,
+    "status": "no_tool_needed",
+    "tool_calls": [],
+    "final_response": "The number of downtime hours can’t be negative. Could you provide a non‑negative number of hours for the calculation?"
+  },
+  {
+    "timestamp": "2026-12-27T07:54:43.644015+00:00",
+    "user_query": "direct validation test",
+    "arguments": "{\"hours\": -4, \"cost_per_hour\": 2000}",
+    "tool_name": "calculate_downtime",
+    "status": "error",
+    "error": [
+      {
+        "field": "hours",
+        "message": "Input should be greater than or equal to 0"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-27T07:54:43.663454+00:00",
+    "user_query": "direct validation test",
+    "arguments": "{\"hours\": \"five\", \"cost_per_hour\": 2000}",
+    "tool_name": "calculate_downtime",
+    "status": "error",
+    "error": [
+      {
+        "field": "hours",
+        "message": "Input should be a valid number"
+      }
+    ]
+  }
+]
