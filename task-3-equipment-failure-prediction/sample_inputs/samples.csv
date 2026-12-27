@@ -1,0 +1,9 @@
+case,Type,Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min]
+Normal operation,M,298.1,308.6,1550,40.0,20
+Normal low-quality unit,L,299.0,309.5,1500,42.0,100
+High torque and worn tool,L,298.5,309.0,1350,65.0,220
+Poor heat dissipation,L,302.5,310.0,1300,55.0,90
+Low power,M,298.0,308.5,2500,10.0,50
+Edge: unknown type,X,298.1,308.6,1550,40.0,20
+Edge: missing torque,M,298.1,308.6,1550,,20
+Edge: negative tool wear,H,298.1,308.6,1550,40.0,-5

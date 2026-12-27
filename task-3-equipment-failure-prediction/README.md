@@ -66,3 +66,8 @@ Next steps are threshold tuning using cross-validation, stronger regularisation 
 - AI4I 2020 is synthetic, so performance on real equipment may differ.
 - A random split ignores any change in machine behaviour over time.
 - The 0.5 decision threshold is not tuned to real maintenance and downtime costs.
+
+## Sample input and output
+Run `python src/predict.py`.
+- Inputs: `sample_inputs/samples.csv` (5 normal cases, 3 invalid ones)
+- Outputs: `sample_outputs/predictions.csv`

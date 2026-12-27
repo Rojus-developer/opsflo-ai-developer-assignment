@@ -19,3 +19,20 @@ flowchart TD
 - `schemas.py`: input rules
 - `functions.py`: the three tools
 - `logger.py`: logs and sample outputs
+
+# Architecture (Task 3)
+
+```mermaid
+flowchart TD
+    A[CSV sensor data] --> B[Clean and drop leakage columns]
+    B --> C[Feature engineering]
+    C --> D[Stratified 80/20 split]
+    D --> E[Pipeline: impute, scale, encode]
+    E --> F[Logistic Regression / Random Forest]
+    F --> G[Cross-validation and test evaluation]
+    G --> H[Saved model]
+    I[New readings] --> J[Validate]
+    J --> K[Feature engineering]
+    K --> H
+    H --> L[Failure probability]
+```

@@ -1,0 +1,9 @@
+case,Type,Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min],error,failure_probability,prediction
+Normal operation,M,298.1,308.6,1550,40.0,20,,0.0,No failure
+Normal low-quality unit,L,299.0,309.5,1500,42.0,100,,0.0,No failure
+High torque and worn tool,L,298.5,309.0,1350,65.0,220,,0.99,Failure
+Poor heat dissipation,L,302.5,310.0,1300,55.0,90,,0.925,Failure
+Low power,M,298.0,308.5,2500,10.0,50,,0.915,Failure
+Edge: unknown type,X,298.1,308.6,1550,40.0,20,"Type must be L, M or H",,Rejected
+Edge: missing torque,M,298.1,308.6,1550,,20,Torque [Nm] is missing or not a number,,Rejected
+Edge: negative tool wear,H,298.1,308.6,1550,40.0,-5,Tool wear [min] cannot be negative,,Rejected
