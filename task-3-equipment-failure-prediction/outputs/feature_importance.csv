@@ -1,0 +1,10 @@
+,Logistic Regression,Random Forest (default),Random Forest (tuned)
+Type,0.007,0.0472,0.0567
+Air temperature [K],0.0,0.0046,0.0287
+Process temperature [K],0.0078,-0.0051,0.0067
+Rotational speed [rpm],0.1362,0.3336,0.347
+Torque [Nm],0.2585,0.0122,0.0276
+Tool wear [min],0.1732,-0.0048,0.0109
+temperature_difference,0.0219,0.3225,0.3265
+power_W,0.1705,0.1995,0.1963
+wear_torque,0.1079,0.2136,0.2318

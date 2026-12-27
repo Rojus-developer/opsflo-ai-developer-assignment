@@ -1,0 +1,4 @@
+Model,Train F1,CV F1,Test F1,Train-test gap
+Logistic Regression,0.2764,0.2713,0.2978,-0.0214
+Random Forest (default),1.0,0.887,0.8618,0.1382
+Random Forest (tuned),1.0,0.8889,0.88,0.12
