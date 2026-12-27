@@ -1,3 +1,2 @@
-openai
-pydantic>=2.14
-python-dotenv
+-r task-3-equipment-failure-prediction/requirements.txt
+-r task-5-structured-tool-calling/requirements.txt
